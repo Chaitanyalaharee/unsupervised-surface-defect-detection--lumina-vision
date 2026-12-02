@@ -1,0 +1,55 @@
+{
+  "model_name": "ConvolutionalAutoencoder",
+  "category": "cable",
+  "device": "cpu",
+  "config": {
+    "category": "cable",
+    "image_size": 256,
+    "in_channels": 3,
+    "base_channels": 32,
+    "latent_channels": 128,
+    "loss_type": "mse_l1",
+    "score_top_k_fraction": 0.01
+  },
+  "training_params": {
+    "epochs_requested": 10,
+    "epochs_completed": 10,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "optimizer": "AdamW",
+    "use_augmentation": true,
+    "val_ratio": 0.15,
+    "seed": 42,
+    "train_samples": 190,
+    "val_samples": 34,
+    "training_seconds": 1139.22
+  },
+  "best_val_loss": 0.03402397409081459,
+  "threshold": 0.3887618485356466,
+  "calibration": {
+    "threshold": 0.3887618485356466,
+    "val_min": 0.10143963992595673,
+    "val_max": 0.3061493933200836,
+    "val_mean": 0.2005108827177216,
+    "val_std": 0.06275032193930834,
+    "val_p95": 0.30486157089471816,
+    "val_p99": 0.3057770293951035,
+    "k_std": 3.0,
+    "pixel_ref_min": 0.007686587804928422,
+    "pixel_ref_max": 0.3039375144839357
+  },
+  "leakage_check": {
+    "passed": true,
+    "train_count": 190,
+    "val_count": 34,
+    "test_count": 150,
+    "train_val_path_overlap": 0,
+    "train_test_path_overlap": 0,
+    "val_test_path_overlap": 0,
+    "non_normal_in_train": 0,
+    "non_normal_in_val": 0,
+    "test_dirs_in_train": 0,
+    "content_hash_overlap": 0
+  },
+  "checkpoint_path": "C:\\Users\\balin\\OneDrive\\Desktop\\computer vision\\artifacts\\autoencoder\\cable\\best_model.pt"
+}

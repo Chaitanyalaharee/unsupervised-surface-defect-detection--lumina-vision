@@ -1,0 +1,3 @@
+Model,Category,Image ROC-AUC,Image PR-AUC,Precision,Recall,F1-Score,Pixel AUROC,Threshold,Inference (ms/img),Artifact Size (MB)
+Autoencoder,hazelnut,0.8664285714285715,0.9335481218382338,1.0,0.5286,0.6916,0.95,0.064794,356.91,57.775
+PatchCore,hazelnut,1.0,0.9999999999999998,1.0,0.9429,0.9706,0.9863,0.619753,354.12,5.862

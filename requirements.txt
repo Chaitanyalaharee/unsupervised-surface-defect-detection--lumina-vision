@@ -1,0 +1,30 @@
+# Core Deep Learning & Computer Vision
+torch>=2.1.0
+torchvision>=0.16.0
+numpy>=1.24.0,<2.0.0
+pillow>=10.0.0
+opencv-python>=4.8.0
+
+# Data Analysis & Scientific Metrics
+pandas>=2.0.0
+scikit-learn>=1.3.0
+scipy>=1.11.0
+
+# Nearest-Neighbor Search (optional on Windows; fallback to PyTorch/NumPy/Scikit-Learn provided)
+# faiss-cpu>=1.7.4
+
+# Visualization & Web Dashboard
+matplotlib>=3.7.0
+plotly>=5.18.0
+streamlit>=1.31.0
+pyarrow>=14.0.0,<20.0.0
+
+# Reports, Documentation & Notebooks
+fpdf2>=2.7.5
+python-pptx>=0.6.23
+nbformat>=5.9.0
+pyyaml>=6.0.1
+tqdm>=4.66.0
+
+# Testing
+pytest>=7.4.0

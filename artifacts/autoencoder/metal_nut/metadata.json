@@ -1,0 +1,55 @@
+{
+  "model_name": "ConvolutionalAutoencoder",
+  "category": "metal_nut",
+  "device": "cpu",
+  "config": {
+    "category": "metal_nut",
+    "image_size": 256,
+    "in_channels": 3,
+    "base_channels": 32,
+    "latent_channels": 128,
+    "loss_type": "mse_l1",
+    "score_top_k_fraction": 0.01
+  },
+  "training_params": {
+    "epochs_requested": 10,
+    "epochs_completed": 10,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "optimizer": "AdamW",
+    "use_augmentation": true,
+    "val_ratio": 0.15,
+    "seed": 42,
+    "train_samples": 187,
+    "val_samples": 33,
+    "training_seconds": 1652.51
+  },
+  "best_val_loss": 0.016820809803903103,
+  "threshold": 0.12742778358957366,
+  "calibration": {
+    "threshold": 0.12742778358957366,
+    "val_min": 0.08617296069860458,
+    "val_max": 0.12733125686645508,
+    "val_mean": 0.10270555656064641,
+    "val_std": 0.008240742342975749,
+    "val_p95": 0.11523916721343994,
+    "val_p99": 0.1241457200050354,
+    "k_std": 3.0,
+    "pixel_ref_min": 0.000717968437820673,
+    "pixel_ref_max": 0.128183741629125
+  },
+  "leakage_check": {
+    "passed": true,
+    "train_count": 187,
+    "val_count": 33,
+    "test_count": 115,
+    "train_val_path_overlap": 0,
+    "train_test_path_overlap": 0,
+    "val_test_path_overlap": 0,
+    "non_normal_in_train": 0,
+    "non_normal_in_val": 0,
+    "test_dirs_in_train": 0,
+    "content_hash_overlap": 0
+  },
+  "checkpoint_path": "C:\\Users\\balin\\OneDrive\\Desktop\\computer vision\\artifacts\\autoencoder\\metal_nut\\best_model.pt"
+}

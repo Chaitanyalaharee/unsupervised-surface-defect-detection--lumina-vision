@@ -1,0 +1,55 @@
+{
+  "model_name": "ConvolutionalAutoencoder",
+  "category": "zipper",
+  "device": "cpu",
+  "config": {
+    "category": "zipper",
+    "image_size": 256,
+    "in_channels": 3,
+    "base_channels": 32,
+    "latent_channels": 128,
+    "loss_type": "mse_l1",
+    "score_top_k_fraction": 0.01
+  },
+  "training_params": {
+    "epochs_requested": 10,
+    "epochs_completed": 10,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "optimizer": "AdamW",
+    "use_augmentation": true,
+    "val_ratio": 0.15,
+    "seed": 42,
+    "train_samples": 204,
+    "val_samples": 36,
+    "training_seconds": 6130.85
+  },
+  "best_val_loss": 0.012914241757243872,
+  "threshold": 0.12637235485017298,
+  "calibration": {
+    "threshold": 0.12637235485017298,
+    "val_min": 0.056525275111198425,
+    "val_max": 0.12974056601524353,
+    "val_mean": 0.07476444552756017,
+    "val_std": 0.014950360568155078,
+    "val_p95": 0.09736757539212704,
+    "val_p99": 0.12637235485017298,
+    "k_std": 3.0,
+    "pixel_ref_min": 0.0012796713097486645,
+    "pixel_ref_max": 0.10023096583783705
+  },
+  "leakage_check": {
+    "passed": true,
+    "train_count": 204,
+    "val_count": 36,
+    "test_count": 151,
+    "train_val_path_overlap": 0,
+    "train_test_path_overlap": 0,
+    "val_test_path_overlap": 0,
+    "non_normal_in_train": 0,
+    "non_normal_in_val": 0,
+    "test_dirs_in_train": 0,
+    "content_hash_overlap": 0
+  },
+  "checkpoint_path": "C:\\Users\\balin\\OneDrive\\Desktop\\computer vision\\artifacts\\autoencoder\\zipper\\best_model.pt"
+}

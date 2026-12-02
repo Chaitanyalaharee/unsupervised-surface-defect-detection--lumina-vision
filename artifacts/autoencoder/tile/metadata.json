@@ -1,0 +1,55 @@
+{
+  "model_name": "ConvolutionalAutoencoder",
+  "category": "tile",
+  "device": "cpu",
+  "config": {
+    "category": "tile",
+    "image_size": 256,
+    "in_channels": 3,
+    "base_channels": 32,
+    "latent_channels": 128,
+    "loss_type": "mse_l1",
+    "score_top_k_fraction": 0.01
+  },
+  "training_params": {
+    "epochs_requested": 10,
+    "epochs_completed": 10,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "optimizer": "AdamW",
+    "use_augmentation": true,
+    "val_ratio": 0.15,
+    "seed": 42,
+    "train_samples": 196,
+    "val_samples": 34,
+    "training_seconds": 4394.12
+  },
+  "best_val_loss": 0.04029301181435585,
+  "threshold": 0.09916263826769059,
+  "calibration": {
+    "threshold": 0.09916263826769059,
+    "val_min": 0.0554976649582386,
+    "val_max": 0.09003773331642151,
+    "val_mean": 0.07300803854184992,
+    "val_std": 0.008718199908613554,
+    "val_p95": 0.08853518813848496,
+    "val_p99": 0.08954983301460744,
+    "k_std": 3.0,
+    "pixel_ref_min": 0.022250369619578124,
+    "pixel_ref_max": 0.08797521132230862
+  },
+  "leakage_check": {
+    "passed": true,
+    "train_count": 196,
+    "val_count": 34,
+    "test_count": 117,
+    "train_val_path_overlap": 0,
+    "train_test_path_overlap": 0,
+    "val_test_path_overlap": 0,
+    "non_normal_in_train": 0,
+    "non_normal_in_val": 0,
+    "test_dirs_in_train": 0,
+    "content_hash_overlap": 0
+  },
+  "checkpoint_path": "C:\\Users\\balin\\OneDrive\\Desktop\\computer vision\\artifacts\\autoencoder\\tile\\best_model.pt"
+}

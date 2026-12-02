@@ -1,0 +1,3 @@
+Model,Category,Image ROC-AUC,Image PR-AUC,Precision,Recall,F1-Score,Pixel AUROC,Threshold,Inference (ms/img),Artifact Size (MB)
+Autoencoder,grid,0.6967418546365916,0.8300847560664704,0.0,0.0,0.0,0.6356,0.164544,709.91,57.782
+PatchCore,grid,0.6934001670843777,0.8797312817008973,1.0,0.3158,0.48,0.9557,0.447762,566.26,5.862

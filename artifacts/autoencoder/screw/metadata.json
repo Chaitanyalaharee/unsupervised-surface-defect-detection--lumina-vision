@@ -1,0 +1,55 @@
+{
+  "model_name": "ConvolutionalAutoencoder",
+  "category": "screw",
+  "device": "cpu",
+  "config": {
+    "category": "screw",
+    "image_size": 256,
+    "in_channels": 3,
+    "base_channels": 32,
+    "latent_channels": 128,
+    "loss_type": "mse_l1",
+    "score_top_k_fraction": 0.01
+  },
+  "training_params": {
+    "epochs_requested": 10,
+    "epochs_completed": 8,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "optimizer": "AdamW",
+    "use_augmentation": true,
+    "val_ratio": 0.15,
+    "seed": 42,
+    "train_samples": 272,
+    "val_samples": 48,
+    "training_seconds": 1207.47
+  },
+  "best_val_loss": 0.010974060278385878,
+  "threshold": 0.12299373614368544,
+  "calibration": {
+    "threshold": 0.12299373614368544,
+    "val_min": 0.0635705217719078,
+    "val_max": 0.11760155111551285,
+    "val_mean": 0.08411373260120551,
+    "val_std": 0.012960001180826646,
+    "val_p95": 0.11110356785356998,
+    "val_p99": 0.11486212819814683,
+    "k_std": 3.0,
+    "pixel_ref_min": 0.001397120663896203,
+    "pixel_ref_max": 0.11493935672939648
+  },
+  "leakage_check": {
+    "passed": true,
+    "train_count": 272,
+    "val_count": 48,
+    "test_count": 160,
+    "train_val_path_overlap": 0,
+    "train_test_path_overlap": 0,
+    "val_test_path_overlap": 0,
+    "non_normal_in_train": 0,
+    "non_normal_in_val": 0,
+    "test_dirs_in_train": 0,
+    "content_hash_overlap": 0
+  },
+  "checkpoint_path": "C:\\Users\\balin\\OneDrive\\Desktop\\computer vision\\artifacts\\autoencoder\\screw\\best_model.pt"
+}

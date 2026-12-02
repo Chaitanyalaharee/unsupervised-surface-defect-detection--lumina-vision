@@ -1,0 +1,45 @@
+# Virtual environments and environment variables
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Python & tool caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.cache/
+
+# Datasets and large archives (do not commit multi-GB MVTec AD archives or zips)
+dataset/mvtec_ad/*/
+dataset/mvtec_ad/*.tar.xz
+dataset/mvtec_ad/*.zip
+data/raw/
+*.tar.xz
+*.zip
+!dataset/mvtec_ad/.gitkeep
+
+# Model weights, memory banks, and large binary artifacts
+artifacts/autoencoder/**/*.pt
+artifacts/autoencoder/**/*.pth
+artifacts/patchcore/**/*.npy
+artifacts/patchcore/**/*.npz
+artifacts/patchcore/**/*.faiss
+artifacts/patchcore/**/*.pkl
+!artifacts/**/.gitkeep
+
+# Local SQLite database and generated user inspection PDFs
+*.db
+*.sqlite
+*.sqlite3
+reports/INSP-*.pdf
+reports/*.csv
+!reports/.gitkeep
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/

@@ -1,0 +1,3 @@
+Model,Category,Image ROC-AUC,Image PR-AUC,Precision,Recall,F1-Score,Pixel AUROC,Threshold,Inference (ms/img),Artifact Size (MB)
+Autoencoder,transistor,0.5499999999999999,0.5277501130998163,1.0,0.1,0.1818,0.586,0.186234,466.24,57.783
+PatchCore,transistor,0.9845833333333334,0.9805270618091139,0.9697,0.8,0.8767,0.9279,0.523393,468.72,5.862

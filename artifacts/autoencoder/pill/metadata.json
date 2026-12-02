@@ -1,0 +1,55 @@
+{
+  "model_name": "ConvolutionalAutoencoder",
+  "category": "pill",
+  "device": "cpu",
+  "config": {
+    "category": "pill",
+    "image_size": 256,
+    "in_channels": 3,
+    "base_channels": 32,
+    "latent_channels": 128,
+    "loss_type": "mse_l1",
+    "score_top_k_fraction": 0.01
+  },
+  "training_params": {
+    "epochs_requested": 10,
+    "epochs_completed": 10,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "optimizer": "AdamW",
+    "use_augmentation": true,
+    "val_ratio": 0.15,
+    "seed": 42,
+    "train_samples": 227,
+    "val_samples": 40,
+    "training_seconds": 1234.08
+  },
+  "best_val_loss": 0.011715777684003115,
+  "threshold": 0.102032231137333,
+  "calibration": {
+    "threshold": 0.102032231137333,
+    "val_min": 0.08630635589361191,
+    "val_max": 0.10110168159008026,
+    "val_mean": 0.09163374565541745,
+    "val_std": 0.0034661618273051824,
+    "val_p95": 0.09688250273466109,
+    "val_p99": 0.10018216446042061,
+    "k_std": 3.0,
+    "pixel_ref_min": 0.0010720831633079797,
+    "pixel_ref_max": 0.10116627885401253
+  },
+  "leakage_check": {
+    "passed": true,
+    "train_count": 227,
+    "val_count": 40,
+    "test_count": 167,
+    "train_val_path_overlap": 0,
+    "train_test_path_overlap": 0,
+    "val_test_path_overlap": 0,
+    "non_normal_in_train": 0,
+    "non_normal_in_val": 0,
+    "test_dirs_in_train": 0,
+    "content_hash_overlap": 0
+  },
+  "checkpoint_path": "C:\\Users\\balin\\OneDrive\\Desktop\\computer vision\\artifacts\\autoencoder\\pill\\best_model.pt"
+}

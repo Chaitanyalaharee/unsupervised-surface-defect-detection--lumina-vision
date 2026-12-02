@@ -1,0 +1,55 @@
+{
+  "model_name": "ConvolutionalAutoencoder",
+  "category": "transistor",
+  "device": "cpu",
+  "config": {
+    "category": "transistor",
+    "image_size": 256,
+    "in_channels": 3,
+    "base_channels": 32,
+    "latent_channels": 128,
+    "loss_type": "mse_l1",
+    "score_top_k_fraction": 0.01
+  },
+  "training_params": {
+    "epochs_requested": 10,
+    "epochs_completed": 10,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "optimizer": "AdamW",
+    "use_augmentation": true,
+    "val_ratio": 0.15,
+    "seed": 42,
+    "train_samples": 181,
+    "val_samples": 32,
+    "training_seconds": 1704.2
+  },
+  "best_val_loss": 0.032692909240722656,
+  "threshold": 0.18623448324853215,
+  "calibration": {
+    "threshold": 0.18623448324853215,
+    "val_min": 0.1253156065940857,
+    "val_max": 0.18384508788585663,
+    "val_mean": 0.14734959742054343,
+    "val_std": 0.012961628609329572,
+    "val_p95": 0.1728101246058941,
+    "val_p99": 0.1821103934943676,
+    "k_std": 3.0,
+    "pixel_ref_min": 0.0029139921581372618,
+    "pixel_ref_max": 0.17306638641655508
+  },
+  "leakage_check": {
+    "passed": true,
+    "train_count": 181,
+    "val_count": 32,
+    "test_count": 100,
+    "train_val_path_overlap": 0,
+    "train_test_path_overlap": 0,
+    "val_test_path_overlap": 0,
+    "non_normal_in_train": 0,
+    "non_normal_in_val": 0,
+    "test_dirs_in_train": 0,
+    "content_hash_overlap": 0
+  },
+  "checkpoint_path": "C:\\Users\\balin\\OneDrive\\Desktop\\computer vision\\artifacts\\autoencoder\\transistor\\best_model.pt"
+}

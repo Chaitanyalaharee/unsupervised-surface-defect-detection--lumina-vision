@@ -1,0 +1,55 @@
+{
+  "model_name": "ConvolutionalAutoencoder",
+  "category": "toothbrush",
+  "device": "cpu",
+  "config": {
+    "category": "toothbrush",
+    "image_size": 256,
+    "in_channels": 3,
+    "base_channels": 32,
+    "latent_channels": 128,
+    "loss_type": "mse_l1",
+    "score_top_k_fraction": 0.01
+  },
+  "training_params": {
+    "epochs_requested": 2,
+    "epochs_completed": 2,
+    "batch_size": 16,
+    "learning_rate": 0.001,
+    "optimizer": "AdamW",
+    "use_augmentation": true,
+    "val_ratio": 0.15,
+    "seed": 42,
+    "train_samples": 51,
+    "val_samples": 9,
+    "training_seconds": 86.71
+  },
+  "best_val_loss": 0.13715828955173492,
+  "threshold": 0.24726620831366852,
+  "calibration": {
+    "threshold": 0.24726620831366852,
+    "val_min": 0.18186795711517334,
+    "val_max": 0.2356807291507721,
+    "val_mean": 0.1993915537993113,
+    "val_std": 0.015958218171452408,
+    "val_p95": 0.22575716972351073,
+    "val_p99": 0.23369601726531983,
+    "k_std": 3.0,
+    "pixel_ref_min": 0.03746209122240544,
+    "pixel_ref_max": 0.2271591298729186
+  },
+  "leakage_check": {
+    "passed": true,
+    "train_count": 51,
+    "val_count": 9,
+    "test_count": 42,
+    "train_val_path_overlap": 0,
+    "train_test_path_overlap": 0,
+    "val_test_path_overlap": 0,
+    "non_normal_in_train": 0,
+    "non_normal_in_val": 0,
+    "test_dirs_in_train": 0,
+    "content_hash_overlap": 0
+  },
+  "checkpoint_path": "C:\\Users\\balin\\OneDrive\\Desktop\\computer vision\\artifacts\\autoencoder\\toothbrush\\best_model.pt"
+}

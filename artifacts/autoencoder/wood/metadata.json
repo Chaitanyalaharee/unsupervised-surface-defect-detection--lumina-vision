@@ -1,0 +1,55 @@
+{
+  "model_name": "ConvolutionalAutoencoder",
+  "category": "wood",
+  "device": "cpu",
+  "config": {
+    "category": "wood",
+    "image_size": 256,
+    "in_channels": 3,
+    "base_channels": 32,
+    "latent_channels": 128,
+    "loss_type": "mse_l1",
+    "score_top_k_fraction": 0.01
+  },
+  "training_params": {
+    "epochs_requested": 10,
+    "epochs_completed": 10,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "optimizer": "AdamW",
+    "use_augmentation": true,
+    "val_ratio": 0.15,
+    "seed": 42,
+    "train_samples": 210,
+    "val_samples": 37,
+    "training_seconds": 1763.38
+  },
+  "best_val_loss": 0.012451534625142813,
+  "threshold": 0.043075677440818236,
+  "calibration": {
+    "threshold": 0.043075677440818236,
+    "val_min": 0.018531519919633865,
+    "val_max": 0.04167303442955017,
+    "val_mean": 0.02664757816976792,
+    "val_std": 0.005476033090350105,
+    "val_p95": 0.038156258314847945,
+    "val_p99": 0.04053889855742455,
+    "k_std": 3.0,
+    "pixel_ref_min": 0.004743231423199177,
+    "pixel_ref_max": 0.03560709031671341
+  },
+  "leakage_check": {
+    "passed": true,
+    "train_count": 210,
+    "val_count": 37,
+    "test_count": 79,
+    "train_val_path_overlap": 0,
+    "train_test_path_overlap": 0,
+    "val_test_path_overlap": 0,
+    "non_normal_in_train": 0,
+    "non_normal_in_val": 0,
+    "test_dirs_in_train": 0,
+    "content_hash_overlap": 0
+  },
+  "checkpoint_path": "C:\\Users\\balin\\OneDrive\\Desktop\\computer vision\\artifacts\\autoencoder\\wood\\best_model.pt"
+}

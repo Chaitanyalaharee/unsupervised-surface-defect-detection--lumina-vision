@@ -1,0 +1,83 @@
+{
+  "config": {
+    "category": "bottle",
+    "backbone_name": "resnet18",
+    "pretrained_backbone": true,
+    "layers": [
+      "layer2",
+      "layer3"
+    ],
+    "image_size": 256,
+    "coreset_sampling_ratio": 0.15,
+    "max_memory_patches": 4000,
+    "coreset_proj_dim": 128,
+    "num_neighbors": 3,
+    "score_top_k_fraction": 0.01
+  },
+  "threshold": 0.3823711184896942,
+  "val_score_stats": {
+    "threshold": 0.3823711184896942,
+    "val_min": 0.2386886328458786,
+    "val_max": 0.3836049437522888,
+    "val_mean": 0.28187281614349735,
+    "val_std": 0.03349943411539894,
+    "val_p95": 0.343683123588562,
+    "val_p99": 0.37262423932552335,
+    "k_std": 3.0,
+    "pixel_ref_min": 0.09128071814775467,
+    "pixel_ref_max": 0.32134316906333504
+  },
+  "memory_bank_shape": [
+    4000,
+    384
+  ],
+  "search_backend": "torch_cdist",
+  "metadata": {
+    "model_name": "PatchCore",
+    "category": "bottle",
+    "device": "cpu",
+    "fit_stats": {
+      "total_images": 178,
+      "raw_patches": 182272,
+      "memory_bank_patches": 4000,
+      "feature_dim": 384,
+      "search_backend": "torch_cdist"
+    },
+    "training_params": {
+      "backbone_name": "resnet18",
+      "image_size": 256,
+      "coreset_sampling_ratio": 0.15,
+      "max_memory_patches": 4000,
+      "val_ratio": 0.15,
+      "seed": 42,
+      "train_samples": 178,
+      "val_samples": 31,
+      "build_seconds": 38.24
+    },
+    "calibration": {
+      "threshold": 0.3823711184896942,
+      "val_min": 0.2386886328458786,
+      "val_max": 0.3836049437522888,
+      "val_mean": 0.28187281614349735,
+      "val_std": 0.03349943411539894,
+      "val_p95": 0.343683123588562,
+      "val_p99": 0.37262423932552335,
+      "k_std": 3.0,
+      "pixel_ref_min": 0.09128071814775467,
+      "pixel_ref_max": 0.32134316906333504
+    },
+    "leakage_check": {
+      "passed": true,
+      "train_count": 178,
+      "val_count": 31,
+      "test_count": 83,
+      "train_val_path_overlap": 0,
+      "train_test_path_overlap": 0,
+      "val_test_path_overlap": 0,
+      "non_normal_in_train": 0,
+      "non_normal_in_val": 0,
+      "test_dirs_in_train": 0,
+      "content_hash_overlap": 0
+    }
+  }
+}
